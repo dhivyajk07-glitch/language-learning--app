@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinguaLearn</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>LinguaLearn</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#lessons">Lessons</a>
+        <a href="#quiz">Quiz</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h2>Learn English Every Day!</h2>
+    <p>Improve your English skills with LinguaLearn.</p>
+    <button onclick="startLearning()">Start Learning</button>
+</section>
+
+<section id="dashboard">
+    <h2>My Learning Dashboard</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>3</h3>
+            <p>Total Lessons</p>
+        </div>
+
+        <div class="card">
+            <h3>5</h3>
+            <p>Vocabulary Words</p>
+        </div>
+
+        <div class="card">
+            <h3 id="quizScore">0/5</h3>
+            <p>Last Quiz Score</p>
+        </div>
+
+        <div class="card">
+            <h3 id="streakCount">0 🔥</h3>
+            <p>Daily Learning Streak</p>
+        </div>
+    </div>
+
+    <h3>Learning Progress</h3>
+    <div class="progress">
+        <div id="progressBar"></div>
+    </div>
+    <p id="progressText">0% Completed</p>
+    <div class="card">
+    <h3>🌟 Daily Motivation</h3>
+    <p id="motivationText">Keep learning! Every day is a new opportunity.</p>
+    <button onclick="showMotivation()">New Motivation 🔄</button>
+</div>
+</section>
+<section id="lessons">
+    <h2>Our Lessons</h2>
+    <div class="cards">
+        <div class="card" onclick="showVocabulary()">
+            <h3>Vocabulary</h3>
+            <p>Learn new English words.</p>
+        </div>
+        <div class="card" onclick="showGrammar()">
+            <h3>Grammar</h3>
+            <p>Improve grammar skills.</p>
+        </div>
+        <div class="card" onclick="showSpeaking()">
+            <h3>Speaking</h3>
+            <p>Practice English speaking.</p>
+        </div>
+    </div>
+</section>
+
+<section id="vocabulary">
+    <h2>Learn New Words</h2>
+    <div class="vocab-box">
+        <h3 id="word">Beautiful</h3>
+        <p id="meaning">Meaning: அழகான</p>
+        <p id="example">Example: This is a beautiful flower.</p>
+        <button onclick="nextWord()">Next Word</button>
+    </div>
+</section>
+
+<section id="grammar">
+    <h2>Grammar Learning</h2>
+    <div class="vocab-box">
+        <h3 id="grammarTitle">Simple Present Tense</h3>
+        <p id="grammarMeaning">Used for daily habits.</p>
+        <p id="grammarExample">Example: I go to college.</p>
+        <button onclick="nextGrammar()">Next Lesson</button>
+    </div>
+</section>
+
+<section id="speaking">
+    <h2>Speaking Practice</h2>
+    <div class="vocab-box">
+        <h3 id="speakQuestion">Introduce Yourself</h3>
+        <p id="speakExample">Hello! My name is...</p>
+
+        <button onclick="speakSentence()">🔊 Listen</button>
+        <button onclick="startListening()">🎤 Speak Now</button>
+
+        <p id="spokenText">Your speech will appear here.</p>
+        <button onclick="nextSpeaking()">Next Topic</button>
+    </div>
+</section>
+
+<section id="quiz">
+    <h2>English Daily Quiz</h2>
+    <div class="quiz-box">
+        <h3 id="question">Click Start Quiz!</h3>
+        <div id="options"></div>
+        <p id="result"></p>
+        <button id="nextBtn" onclick="startQuiz()">Start Quiz</button>
+        <p id="score"></p>
+        <p id="congratsMessage"></p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 LinguaLearn | Learn English Every Day</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
